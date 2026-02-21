@@ -1,0 +1,3 @@
+Welcome to SE3040 Lab 03
+Node.js File System Module Example
+SLIIT – Faculty of Computing
